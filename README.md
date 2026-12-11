@@ -58,14 +58,6 @@ See the SDK's **[CHANGELOG.md](https://github.com/Kotak-Neo/kotak-neo-python/blo
 
 ---
 
-## 📦 About our previous repo
-
-**[kotak-neo-api-v2](https://github.com/Kotak-Neo/kotak-neo-api-v2)** is our
-retired, legacy SDK. It's not going anywhere overnight, but it won't get new
-features — so start any new project with **[kotak-neo-python](https://github.com/Kotak-Neo/kotak-neo-python)** above instead.
-
----
-
 ## 💬 Need a hand?
 
 - 🐛 **Found a bug, or have an idea?** [Open an issue](https://github.com/Kotak-Neo/kotak-neo-python/issues)
